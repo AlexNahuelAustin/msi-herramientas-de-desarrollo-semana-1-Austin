@@ -1,2 +1,3 @@
 Alex Nahuel Austin
-## EStudiante de programacion
+## Estudiante de programacion
+## Habilidad Front-end
